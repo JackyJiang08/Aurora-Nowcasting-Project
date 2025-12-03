@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.DS_Store
+.cursor/
+temp_nc/
+reports/*.png
+reports/*.json
+# Keep data if it fits, but maybe ignore very large raw files if any individual file > 100MB
+# data/raw/
+

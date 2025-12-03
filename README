@@ -1,0 +1,4 @@
+# UIUC Aurora Nowcasting — Scaffold
+See scripts in `src/`.
+Run `fetch_swpc.py` locally to cache public feeds
+Then implement `align_features.py` to build features.

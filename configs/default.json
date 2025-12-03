@@ -1,0 +1,12 @@
+{
+    "uiuc_lat": 40.1106,
+    "uiuc_lon": -88.2073,
+    "local_timezone_offset_hours": -6,
+    "time_step_minutes": 5,
+    "history_window_minutes": 60,
+    "forecast_horizons_minutes": [30, 60, 90],
+    "l1_to_earth_default_delay_minutes": 45,
+    "ovation_threshold_dev": 0.35,
+    "rule_baseline": { "kp_min": 5.0, "bz_max": -5.0 },
+    "night_hours_local": [18,19,20,21,22,23,0,1,2,3,4,5,6,7]
+}

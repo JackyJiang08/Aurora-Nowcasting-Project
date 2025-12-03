@@ -1,0 +1,5 @@
+start_utc,end_utc,y,confidence,cloud,moon,location,notes
+2025-11-13T03:00:00,2025-11-13T04:00:00,1,5,0,0,UIUC,Strong aurora event
+2025-11-14T03:00:00,2025-11-14T04:00:00,1,5,0,0,UIUC,Strong aurora event
+2025-11-15T03:00:00,2025-11-15T04:00:00,1,5,0,0,UIUC,Strong aurora event
+
